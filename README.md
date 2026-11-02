@@ -19,7 +19,7 @@ các dịch vụ bên ngoài. Quản trị viên hỗ trợ thiết lập máy c
 Luồng làm việc điển hình:
 
 **Tìm tin → kiểm chứng/research → dựng bài → giao việc → thu thập bằng chứng
-→ theo dõi KPI → report/nghiệm thu → tổng hợp lương và doanh thu.**
+→ theo dõi KPI → report/nghiệm thu → tổng hợp vận hành.**
 
 Các nhóm chức năng bên dưới mô tả khả năng trong hệ thống hiện tại. Khả năng sử
 dụng thực tế phụ thuộc module được cấp, cấu hình máy chủ, quyền tài khoản và
@@ -156,12 +156,10 @@ gửi khách. Tạo được tài liệu không đồng nghĩa nội dung đã �
 - Tạo/điền bảng tổng hợp từ mẫu đã cấu hình.
 - Thiết lập thông báo nhắc cập nhật bảng lương/view/KPI tới nơi nhận phù hợp.
 
-### 14. Theo dõi doanh thu và booking
+### 14. Theo dõi hoạt động kinh doanh
 
-- Tổng quan doanh thu và dữ liệu theo tháng.
-- Quản lý lương cứng, booking kênh Owner và booking lẻ kênh công ty.
-- Theo dõi hoa hồng booking công ty, booking ngoài và phí CTV.
-- Gắn link bài vào booking, theo dõi giá trị, thanh toán, khoản chưa thu và ghi chú.
+- Quản lý dữ liệu và tổng hợp theo tháng theo cấu hình của đội ngũ.
+- Theo dõi trạng thái, tài liệu liên quan và ghi chú trong cùng không gian làm việc.
 
 ### 15. Booking Emails
 
