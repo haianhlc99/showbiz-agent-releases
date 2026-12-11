@@ -2,13 +2,13 @@
   "schema_version": 1,
   "kind": "showbiz-server-debian-qa",
   "package": "showbiz-server-qa",
-  "version": "0.2.2~qa1",
+  "version": "0.3.0~qa1",
   "architecture": "amd64",
-  "archive": "showbiz-server-qa_0.2.2.qa1_amd64.deb",
-  "archive_bytes": 483430624,
-  "sha256": "6ce0110baf00b2a4e9316a1070045fa1b43055c1a08159b34ad366088bad0385",
+  "archive": "showbiz-server-qa_0.3.0.qa1_amd64.deb",
+  "archive_bytes": 483671786,
+  "sha256": "3fb2dc7f18734bf675ce8d14f2ec3663af7d471ab71cb17042a913c60250134f",
   "ota_ready": false,
   "signature_alg": "ed25519",
   "key_id": "33459390dd3537c4",
-  "signature": "vHN1FlS+5LAG9dOSt21opSRrgsXSKODshxa6XNAWFcN9AptKQEzhI128zDY+97PE4GMMxCnbe0ZCavlQ6iaHAA=="
+  "signature": "lvzsz0ChsUXp0T5EkEKOuwUW7AuhBWj2jlw7USjUB5Ts9ZtCCG+5X4zYdqa/89TGgpMIT5ZL96cFGDEgSZQqDw=="
 }
